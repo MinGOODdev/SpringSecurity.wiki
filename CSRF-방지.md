@@ -8,10 +8,10 @@
 대신 CSRF 방지 기능을 적용하고 싶지 않을 때는 명시적으로 비활성화해야 한다.
 
 ### HTML 폼을 사용할 때의 토큰 값 연계
-* HTML 폼으로 요청을 전송할 때는 스프링 시큐리티가 제공하는 <code>\<sec:csrfInput></code> 요소를 사용한다.<br/>
+* HTML 폼으로 요청을 전송할 때는 스프링 시큐리티가 제공하는 <code>\<sec:csrfInput></code> 요소를 사용한다.
 <code>\<sec:csrfInput></code> 요소는 HTML 형식으로 변환될 때 CSRF 토큰 값을 전달하는 hidden 항목이 된다.
 
 ### Ajax를 사용할 때의 연계
-* Ajax로 요청을 전송할 때는 스프링 시큐리티가 제공하는 <code>\<sec:csrfMetaTags></code> 요소를 사용한다.<br/>
+* Ajax로 요청을 전송할 때는 스프링 시큐리티가 제공하는 <code>\<sec:csrfMetaTags></code> 요소를 사용한다.
 <code>\<sec:csrfMetaTags></code> 요소는 HTML 형식으로 변환될 때 CSRF 토큰 값을 전달하는 \<meta> 요소가 된다.<br/>
 \<meta> 요소에 설정된 값들은 Ajax 통신을 할 때 요청 헤더에 설정되어 전달된다.

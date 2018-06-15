@@ -15,6 +15,6 @@
 * <code>\<sec:csrfInput></code> 요소는 HTML 형식으로 변환될 때 CSRF 토큰 값을 전달하는 hidden 항목이 됩니다.
 
 ## Ajax를 사용할 때의 연계
-* Ajax로 요청을 전송할 때는 스프링 시큐리티가 제공하는 <code>\<sec:csrfMetaTags></code> 요소를 사용합니다.
-* <code>\<sec:csrfMetaTags></code> 요소는 HTML 형식으로 변환될 때 CSRF 토큰 값을 전달하는 ```<meta>``` 요소가 됩니다.
+* Ajax로 요청을 전송할 때는 스프링 시큐리티가 제공하는 ```<sec:csrfMetaTags>``` 요소를 사용합니다.
+* ```<sec:csrfMetaTags>``` 요소는 HTML 형식으로 변환될 때 CSRF 토큰 값을 전달하는 ```<meta>``` 요소가 됩니다.
 * ```<meta>``` 요소에 설정된 값들은 Ajax 통신을 할 때 요청 헤더에 설정되어 전달됩니다.
